@@ -5,7 +5,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-12-01",
-    "replacement": "Jun 2, 2026",
+    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
     "status": "deprecated"
   },
   {
@@ -14,7 +14,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-12-01",
-    "replacement": "Jun 2, 2026",
+    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
     "status": "deprecated"
   },
   {
@@ -23,7 +23,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-12-01",
-    "replacement": "Jun 2, 2026",
+    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
     "status": "deprecated"
   },
   {
@@ -32,7 +32,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-12-11",
-    "replacement": "Jun 11, 2026",
+    "replacement": "gpt-6.1-sol",
     "status": "deprecated"
   },
   {
@@ -41,7 +41,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-12-11",
-    "replacement": "Jun 11, 2026",
+    "replacement": "gpt-6.1-terra",
     "status": "deprecated"
   },
   {
@@ -50,7 +50,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-12-11",
-    "replacement": "Jun 11, 2026",
+    "replacement": "gpt-6-luna",
     "status": "deprecated"
   },
   {
@@ -59,7 +59,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-12-11",
-    "replacement": "Jun 11, 2026",
+    "replacement": "gpt-6.1-sol (reasoning.mode: pro) in the Responses API",
     "status": "deprecated"
   },
   {
@@ -68,7 +68,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-12-11",
-    "replacement": "Jun 11, 2026",
+    "replacement": "gpt-6.1-sol",
     "status": "deprecated"
   },
   {
@@ -77,7 +77,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-12-11",
-    "replacement": "Jun 11, 2026",
+    "replacement": "gpt-6.1-sol (reasoning.mode: pro) in the Responses API",
     "status": "deprecated"
   },
   {
@@ -86,7 +86,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-06",
-    "replacement": "Oct 1, 2026",
+    "replacement": "gpt-realtime-2.1-mini",
     "status": "deprecated"
   },
   {
@@ -95,7 +95,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-06",
-    "replacement": "Oct 1, 2026",
+    "replacement": "gpt-realtime-2.1-mini",
     "status": "deprecated"
   },
   {
@@ -104,7 +104,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-06",
-    "replacement": "Oct 1, 2026",
+    "replacement": "gpt-realtime-2.1-mini",
     "status": "deprecated"
   },
   {
@@ -113,7 +113,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-14",
-    "replacement": "Oct 14, 2026",
+    "replacement": "gpt-6-luna",
     "status": "deprecated"
   },
   {
@@ -122,7 +122,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-14",
-    "replacement": "Oct 14, 2026",
+    "replacement": "gpt-6-luna",
     "status": "deprecated"
   },
   {
@@ -131,7 +131,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-14",
-    "replacement": "Oct 14, 2026",
+    "replacement": "gpt-6-luna",
     "status": "deprecated"
   },
   {
@@ -140,7 +140,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-14",
-    "replacement": "Oct 14, 2026",
+    "replacement": "gpt-6-luna",
     "status": "deprecated"
   },
   {
@@ -149,7 +149,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-20",
-    "replacement": "Jul 20, 2026",
+    "replacement": "gpt-realtime-2.1",
     "status": "deprecated"
   },
   {
@@ -158,7 +158,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-20",
-    "replacement": "Jul 20, 2026",
+    "replacement": "gpt-audio-1.5",
     "status": "deprecated"
   },
   {
@@ -167,7 +167,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-20",
-    "replacement": "Jul 20, 2026",
+    "replacement": "gpt-audio-1.5",
     "status": "deprecated"
   },
   {
@@ -176,7 +176,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-20",
-    "replacement": "Jul 20, 2026",
+    "replacement": "gpt-realtime-2.1",
     "status": "deprecated"
   },
   {
@@ -185,7 +185,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-20",
-    "replacement": "Jul 20, 2026",
+    "replacement": "gpt-realtime-2.1-mini",
     "status": "deprecated"
   },
   {
@@ -194,7 +194,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-20",
-    "replacement": "Jul 20, 2026",
+    "replacement": "gpt-audio-1.5",
     "status": "deprecated"
   },
   {
@@ -203,7 +203,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-20",
-    "replacement": "Jul 20, 2026",
+    "replacement": "gpt-realtime-2.1-mini",
     "status": "deprecated"
   },
   {
@@ -212,7 +212,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-20",
-    "replacement": "Jul 20, 2026",
+    "replacement": "gpt-audio-1.5",
     "status": "deprecated"
   },
   {
@@ -221,7 +221,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-20",
-    "replacement": "Jul 20, 2026",
+    "replacement": "gpt-4o-mini-transcribe-2025-12-15",
     "status": "deprecated"
   },
   {
@@ -230,7 +230,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-02-01",
-    "replacement": "Nov 5, 2026",
+    "replacement": "The most capable cyber model available to you.",
     "status": "deprecated"
   },
   {
@@ -239,7 +239,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-02-10",
-    "replacement": "Nov 10, 2026",
+    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
     "status": "deprecated"
   },
   {
@@ -248,7 +248,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-02-26",
-    "replacement": "Aug 26, 2026",
+    "replacement": "gpt-live-transcribe or gpt-transcribe",
     "status": "deprecated"
   },
   {
@@ -257,7 +257,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-02-26",
-    "replacement": "Aug 26, 2026",
+    "replacement": "gpt-live-transcribe or gpt-transcribe",
     "status": "deprecated"
   },
   {
@@ -266,7 +266,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-02-26",
-    "replacement": "Aug 26, 2026",
+    "replacement": "gpt-live-transcribe or gpt-transcribe",
     "status": "deprecated"
   },
   {
@@ -275,7 +275,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-02-26",
-    "replacement": "Aug 26, 2026",
+    "replacement": "gpt-live-transcribe or gpt-transcribe",
     "status": "deprecated"
   },
   {
@@ -284,7 +284,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-04-01",
-    "replacement": "Oct 1, 2026",
+    "replacement": "gpt-6-sol",
     "status": "deprecated"
   },
   {
@@ -293,7 +293,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-04-01",
-    "replacement": "Oct 1, 2026",
+    "replacement": "gpt-6-luna",
     "status": "deprecated"
   },
   {
@@ -302,7 +302,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-04-01",
-    "replacement": "Oct 1, 2026",
+    "replacement": "gpt-6-sol",
     "status": "deprecated"
   },
   {
@@ -311,7 +311,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-11-30",
-    "replacement": "Jun 3, 2026",
+    "replacement": "Move prompt content into your application code. Migration guide",
     "status": "deprecated"
   },
   {
@@ -320,7 +320,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-11-30",
-    "replacement": "Jun 3, 2026",
+    "replacement": "Migrate to Promptfoo. For fine-tuning graders, see the fine-tuning timeline.",
     "status": "deprecated"
   },
   {
@@ -329,7 +329,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-11-30",
-    "replacement": "Jun 3, 2026",
+    "replacement": "Agents SDK or ChatGPT Workspace Agents. Migration guide. ChatKit remains available.",
     "status": "deprecated"
   },
   {
@@ -338,7 +338,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-12-15",
-    "replacement": "May 7, 2026",
+    "replacement": "See the fine-tuning timeline.",
     "status": "deprecated"
   },
   {
@@ -347,7 +347,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-01-11",
-    "replacement": "Nov 18, 2026",
+    "replacement": "The same models with EU data residency and Standard processing (service_tier: default), or the GPT-6.2 model family.",
     "status": "deprecated"
   },
   {
@@ -356,7 +356,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-02-26",
-    "replacement": "Aug 26, 2026",
+    "replacement": "/v1/realtime/translations",
     "status": "deprecated"
   },
   {
@@ -365,7 +365,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-10-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-terra",
     "status": "deprecated"
   },
   {
@@ -374,7 +374,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-10-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -383,7 +383,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-10-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -392,7 +392,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-10-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -401,7 +401,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-10-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-luna",
     "status": "deprecated"
   },
   {
@@ -410,7 +410,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-10-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -419,7 +419,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-10-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-image-2.5-sunburst or gpt-image-2.5-flare",
     "status": "deprecated"
   },
   {
@@ -428,7 +428,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-10-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -437,7 +437,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-10-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-sol (reasoning.mode: pro)",
     "status": "deprecated"
   },
   {
@@ -446,7 +446,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-10-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -455,7 +455,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-10-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-terra",
     "status": "deprecated"
   },
   {
@@ -464,7 +464,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-10-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-terra",
     "status": "deprecated"
   },
   {
@@ -473,7 +473,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-10-01",
-    "replacement": "Sep 11, 2026",
+    "replacement": "The most capable cyber model available to you.",
     "status": "deprecated"
   },
   {
@@ -482,7 +482,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-09-28",
-    "replacement": "Sep 26, 2025",
+    "replacement": "gpt-5.6-terra",
     "status": "deprecated"
   },
   {
@@ -491,7 +491,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-09-28",
-    "replacement": "Sep 26, 2025",
+    "replacement": "gpt-5.6-terra",
     "status": "deprecated"
   },
   {
@@ -500,7 +500,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-09-28",
-    "replacement": "Sep 26, 2025",
+    "replacement": "gpt-5.6-terra",
     "status": "deprecated"
   },
   {
@@ -509,7 +509,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-09-28",
-    "replacement": "Sep 26, 2025",
+    "replacement": "gpt-5.6-terra",
     "status": "deprecated"
   },
   {
@@ -518,7 +518,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-09-24",
-    "replacement": "Mar 24, 2026",
+    "replacement": "No one-to-one replacement",
     "status": "deprecated"
   },
   {
@@ -527,7 +527,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-09-24",
-    "replacement": "Mar 24, 2026",
+    "replacement": "No one-to-one replacement",
     "status": "deprecated"
   },
   {
@@ -536,7 +536,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-09-24",
-    "replacement": "Mar 24, 2026",
+    "replacement": "No one-to-one replacement",
     "status": "deprecated"
   },
   {
@@ -545,7 +545,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-09-24",
-    "replacement": "Mar 24, 2026",
+    "replacement": "No one-to-one replacement",
     "status": "deprecated"
   },
   {
@@ -554,7 +554,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-09-24",
-    "replacement": "Mar 24, 2026",
+    "replacement": "No one-to-one replacement",
     "status": "deprecated"
   },
   {
@@ -563,7 +563,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-09-24",
-    "replacement": "Mar 24, 2026",
+    "replacement": "No one-to-one replacement",
     "status": "deprecated"
   },
   {
@@ -572,7 +572,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-08-26",
-    "replacement": "Aug 26, 2025",
+    "replacement": "Responses API and Conversations API (migration guide)",
     "status": "deprecated"
   },
   {
@@ -581,7 +581,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-08-10",
-    "replacement": "May 8, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -590,7 +590,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-08-10",
-    "replacement": "May 8, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -599,7 +599,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-07-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-terra",
     "status": "deprecated"
   },
   {
@@ -608,7 +608,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-07-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-terra",
     "status": "deprecated"
   },
   {
@@ -617,7 +617,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-07-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-terra",
     "status": "deprecated"
   },
   {
@@ -626,7 +626,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-07-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -635,7 +635,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-07-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -644,7 +644,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-07-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -653,7 +653,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-07-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -662,7 +662,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-07-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -671,7 +671,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-07-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-terra",
     "status": "deprecated"
   },
   {
@@ -680,7 +680,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-07-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-audio-1.5",
     "status": "deprecated"
   },
   {
@@ -689,7 +689,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-07-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-realtime-2.1-mini",
     "status": "deprecated"
   },
   {
@@ -698,7 +698,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-07-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -707,7 +707,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-07-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -716,7 +716,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-07-23",
-    "replacement": "Apr 22, 2026",
+    "replacement": "gpt-5.6-sol",
     "status": "deprecated"
   },
   {
@@ -725,7 +725,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-05-12",
-    "replacement": "Nov 14, 2025",
+    "replacement": "gpt-image-2, gpt-image-1, or gpt-image-1-mini",
     "status": "deprecated"
   },
   {
@@ -734,7 +734,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-05-12",
-    "replacement": "Nov 14, 2025",
+    "replacement": "gpt-image-2, gpt-image-1, or gpt-image-1-mini",
     "status": "deprecated"
   },
   {
@@ -743,7 +743,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-05-12",
-    "replacement": "Sep 15, 2025",
+    "replacement": "Realtime API migration guide",
     "status": "deprecated"
   },
   {
@@ -752,7 +752,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-05-07",
-    "replacement": "Sep 15, 2025",
+    "replacement": "gpt-realtime-1.5",
     "status": "deprecated"
   },
   {
@@ -761,7 +761,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-05-07",
-    "replacement": "Sep 15, 2025",
+    "replacement": "gpt-realtime-1.5",
     "status": "deprecated"
   },
   {
@@ -770,7 +770,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-05-07",
-    "replacement": "Sep 15, 2025",
+    "replacement": "gpt-realtime-1.5",
     "status": "deprecated"
   },
   {
@@ -779,7 +779,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-05-07",
-    "replacement": "Sep 15, 2025",
+    "replacement": "gpt-realtime-mini",
     "status": "deprecated"
   },
   {
@@ -788,7 +788,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-05-07",
-    "replacement": "Sep 15, 2025",
+    "replacement": "gpt-audio-1.5",
     "status": "deprecated"
   },
   {
@@ -797,7 +797,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-05-07",
-    "replacement": "Sep 15, 2025",
+    "replacement": "gpt-audio-mini",
     "status": "deprecated"
   },
   {
@@ -806,7 +806,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-03-26",
-    "replacement": "Sep 26, 2025",
+    "replacement": "gpt-5, or gpt-4.1 for latency-sensitive tasks that don’t require reasoning",
     "status": "deprecated"
   },
   {
@@ -815,7 +815,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-03-26",
-    "replacement": "Sep 26, 2025",
+    "replacement": "gpt-5, or gpt-4.1 for latency-sensitive tasks that don’t require reasoning",
     "status": "deprecated"
   },
   {
@@ -824,7 +824,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-02-17",
-    "replacement": "Nov 18, 2025",
+    "replacement": "gpt-5.1-chat-latest",
     "status": "deprecated"
   },
   {
@@ -833,7 +833,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-02-12",
-    "replacement": "Nov 17, 2025",
+    "replacement": "gpt-5-codex-mini",
     "status": "deprecated"
   },
   {
@@ -842,7 +842,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2025-10-27",
-    "replacement": "Apr 28, 2025",
+    "replacement": "omni-moderation",
     "status": "deprecated"
   },
   {
@@ -851,7 +851,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2025-10-27",
-    "replacement": "Apr 28, 2025",
+    "replacement": "omni-moderation",
     "status": "deprecated"
   },
   {
@@ -860,7 +860,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2025-10-27",
-    "replacement": "Apr 28, 2025",
+    "replacement": "omni-moderation",
     "status": "deprecated"
   },
   {
@@ -869,7 +869,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2025-10-27",
-    "replacement": "Apr 28, 2025",
+    "replacement": "o4-mini",
     "status": "deprecated"
   },
   {
@@ -878,7 +878,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2025-10-10",
-    "replacement": "Jun 10, 2025",
+    "replacement": "gpt-realtime-1.5",
     "status": "deprecated"
   },
   {
@@ -887,7 +887,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2025-10-10",
-    "replacement": "Jun 10, 2025",
+    "replacement": "gpt-audio-1.5",
     "status": "deprecated"
   },
   {
@@ -896,7 +896,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2025-07-28",
-    "replacement": "Apr 28, 2025",
+    "replacement": "o3",
     "status": "deprecated"
   },
   {
@@ -905,7 +905,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2025-07-14",
-    "replacement": "Apr 14, 2025",
+    "replacement": "gpt-4.1",
     "status": "deprecated"
   },
   {
@@ -914,7 +914,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2025-06-06",
-    "replacement": "Jun 6, 2024",
+    "replacement": "gpt-4o",
     "status": "deprecated"
   },
   {
@@ -923,7 +923,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2025-06-06",
-    "replacement": "Jun 6, 2024",
+    "replacement": "gpt-4o",
     "status": "deprecated"
   },
   {
@@ -932,7 +932,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2025-06-06",
-    "replacement": "Jun 13, 2023",
+    "replacement": "gpt-4o",
     "status": "deprecated"
   },
   {
@@ -941,7 +941,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-12-18",
-    "replacement": "Oct 2, 2024",
+    "replacement": "OpenAI-Beta: assistants=v2 (migration guide)",
     "status": "deprecated"
   },
   {
@@ -950,7 +950,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-12-06",
-    "replacement": "Jun 6, 2024",
+    "replacement": "gpt-4o",
     "status": "deprecated"
   },
   {
@@ -959,7 +959,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-12-06",
-    "replacement": "Jun 6, 2024",
+    "replacement": "gpt-4o",
     "status": "deprecated"
   },
   {
@@ -968,7 +968,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-10-28",
-    "replacement": "Aug 29, 2024",
+    "replacement": "gpt-4o-mini",
     "status": "deprecated"
   },
   {
@@ -977,7 +977,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-10-28",
-    "replacement": "Aug 29, 2024",
+    "replacement": "gpt-4o-mini",
     "status": "deprecated"
   },
   {
@@ -986,7 +986,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-09-13",
-    "replacement": "Nov 6, 2023",
+    "replacement": "gpt-3.5-turbo",
     "status": "deprecated"
   },
   {
@@ -995,7 +995,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-09-13",
-    "replacement": "Nov 6, 2023",
+    "replacement": "gpt-3.5-turbo",
     "status": "deprecated"
   },
   {
@@ -1004,7 +1004,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-09-13",
-    "replacement": "Jun 13, 2023",
+    "replacement": "gpt-3.5-turbo",
     "status": "deprecated"
   },
   {
@@ -1013,7 +1013,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-06-13",
-    "replacement": "Jun 13, 2023",
+    "replacement": "gpt-4o",
     "status": "deprecated"
   },
   {
@@ -1022,7 +1022,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Aug 22, 2023",
+    "replacement": "/v1/fine_tuning/jobs",
     "status": "deprecated"
   },
   {
@@ -1031,7 +1031,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "gpt-3.5-turbo-instruct",
     "status": "deprecated"
   },
   {
@@ -1040,7 +1040,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "gpt-3.5-turbo-instruct",
     "status": "deprecated"
   },
   {
@@ -1049,7 +1049,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "gpt-3.5-turbo-instruct",
     "status": "deprecated"
   },
   {
@@ -1058,7 +1058,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "gpt-3.5-turbo-instruct",
     "status": "deprecated"
   },
   {
@@ -1067,7 +1067,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "gpt-3.5-turbo-instruct",
     "status": "deprecated"
   },
   {
@@ -1076,7 +1076,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "gpt-3.5-turbo-instruct",
     "status": "deprecated"
   },
   {
@@ -1085,7 +1085,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "babbage-002",
     "status": "deprecated"
   },
   {
@@ -1094,7 +1094,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "babbage-002",
     "status": "deprecated"
   },
   {
@@ -1103,7 +1103,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "davinci-002",
     "status": "deprecated"
   },
   {
@@ -1112,7 +1112,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "davinci-002",
     "status": "deprecated"
   },
   {
@@ -1121,7 +1121,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "gpt-3.5-turbo-instruct",
     "status": "deprecated"
   },
   {
@@ -1130,7 +1130,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "gpt-4o",
     "status": "deprecated"
   },
   {
@@ -1139,7 +1139,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "gpt-4o",
     "status": "deprecated"
   },
   {
@@ -1148,7 +1148,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "/v1/chat/completions",
     "status": "deprecated"
   },
   {
@@ -1157,7 +1157,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "babbage-002",
     "status": "deprecated"
   },
   {
@@ -1166,7 +1166,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "babbage-002",
     "status": "deprecated"
   },
   {
@@ -1175,7 +1175,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "davinci-002",
     "status": "deprecated"
   },
   {
@@ -1184,7 +1184,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "davinci-002, gpt-3.5-turbo, gpt-4o",
     "status": "deprecated"
   },
   {
@@ -1193,7 +1193,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1202,7 +1202,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1211,7 +1211,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1220,7 +1220,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1229,7 +1229,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1238,7 +1238,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1247,7 +1247,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1256,7 +1256,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1265,7 +1265,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1274,7 +1274,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1283,7 +1283,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1292,7 +1292,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1301,7 +1301,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1310,7 +1310,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1319,7 +1319,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1328,7 +1328,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2024-01-04",
-    "replacement": "Jul 6, 2023",
+    "replacement": "text-embedding-3-small",
     "status": "deprecated"
   },
   {
@@ -1337,7 +1337,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2023-03-23",
-    "replacement": "Mar 20, 2023",
+    "replacement": "gpt-4o",
     "status": "deprecated"
   },
   {
@@ -1346,7 +1346,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2023-03-23",
-    "replacement": "Mar 20, 2023",
+    "replacement": "gpt-4o",
     "status": "deprecated"
   },
   {
@@ -1355,7 +1355,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2023-03-23",
-    "replacement": "Mar 20, 2023",
+    "replacement": "gpt-4o",
     "status": "deprecated"
   },
   {
@@ -1364,7 +1364,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2023-03-23",
-    "replacement": "Mar 20, 2023",
+    "replacement": "gpt-4o",
     "status": "deprecated"
   },
   {
@@ -1373,7 +1373,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2022-12-03",
-    "replacement": "Jun 3, 2022",
+    "replacement": "/v1/models",
     "status": "deprecated"
   },
   {
@@ -1382,7 +1382,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2022-12-03",
-    "replacement": "Jun 3, 2022",
+    "replacement": "View transition guide",
     "status": "deprecated"
   },
   {
@@ -1391,7 +1391,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2022-12-03",
-    "replacement": "Jun 3, 2022",
+    "replacement": "View transition guide",
     "status": "deprecated"
   },
   {
@@ -1400,7 +1400,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2022-12-03",
-    "replacement": "Jun 3, 2022",
+    "replacement": "View transition guide",
     "status": "deprecated"
   },
   {
