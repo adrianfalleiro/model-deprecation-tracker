@@ -54,6 +54,29 @@ class TestOpenAIScraper:
         )
 
 
+    def test_replacement_column_found_by_header(self):
+        html = """
+        <table>
+          <tr><th>Shutdown date</th><th>Affected model</th><th>Status</th>
+              <th>Recommended replacement</th><th>Notice date</th></tr>
+          <tr><td>Jun 11, 2026</td><td>o3</td><td>Deprecated</td>
+              <td>gpt-5.5</td><td>Dec 11, 2025</td></tr>
+        </table>
+        <table>
+          <tr><th>Date</th><th>Update</th></tr>
+          <tr><td>May 7, 2026</td><td>Fine-tuning changes.</td></tr>
+        </table>
+        """
+        assert scrape_openai(html) == [
+            DeprecationEntry(
+                provider="OpenAI",
+                model_name="o3",
+                shutdown_date=datetime.date(2026, 6, 11),
+                replacement="gpt-5.5",
+                status="deprecated",
+            )
+        ]
+
 class TestAnthropicScraper:
     def test_parses_active_model(self):
         entries = scrape_anthropic(_load_fixture("anthropic.html"))

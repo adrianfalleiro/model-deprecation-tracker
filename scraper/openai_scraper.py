@@ -30,8 +30,12 @@ def _parse_table(table: BeautifulSoup) -> list[DeprecationEntry]:
     if not rows:
         return []
 
-    headers = [_normalize_text(th.get_text()) for th in rows[0].find_all(["th", "td"])]
+    headers = [_normalize_text(th.get_text()).lower() for th in rows[0].find_all(["th", "td"])]
     num_cols = len(headers)
+    replacement_col = next((i for i, h in enumerate(headers) if "replacement" in h), None)
+    if num_cols < 3 or replacement_col is None:
+        return []
+
     entries = []
 
     for row in rows[1:]:
@@ -40,14 +44,8 @@ def _parse_table(table: BeautifulSoup) -> list[DeprecationEntry]:
             continue
 
         cell_texts = [_normalize_text(cell.get_text()) for cell in cells]
-
-        if num_cols == 3:
-            shutdown_text, model_name, replacement = cell_texts[0], cell_texts[1], cell_texts[2]
-        elif num_cols >= 4:
-            shutdown_text, model_name = cell_texts[0], cell_texts[1]
-            replacement = cell_texts[-1]
-        else:
-            continue
+        shutdown_text, model_name = cell_texts[0], cell_texts[1]
+        replacement = cell_texts[replacement_col]
 
         if not model_name:
             continue
