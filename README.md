@@ -19,14 +19,14 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-11-30*
+*Last updated: 2026-12-01*
 
 ### Anthropic
 
 | Model | Model ID | Status | Deprecated | Shutdown | Replacement |
 |-------|----------|--------|------------|----------|-------------|
 | claude-haiku-4-5-20251001 |  | active | TBD | 🔴 2026-10-15 |  |
-| claude-sonnet-4-5-20250929 |  | deprecated | 2026-09-30 | 🔴 2026-11-30 | claude-sonnet-5-5 |
+| claude-sonnet-4-5-20250929 |  | retired | 2026-09-30 | 🔴 2026-11-30 | claude-sonnet-5-5 |
 | claude-opus-4-5-20251101 |  | deprecated | 2026-11-23 | 2027-01-22 | claude-opus-5-5 |
 | claude-opus-4-6 |  | active | TBD | 2027-02-05 |  |
 | claude-sonnet-4-6 |  | active | TBD | 2027-02-17 |  |
@@ -179,18 +179,18 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | o3-mini-2025-01-31, o3-mini |  | deprecated | TBD | 🔴 2026-10-23 | gpt-5.6-sol |
 | ft-o4-mini-2025-04-16 |  | deprecated | TBD | 🔴 2026-10-23 | gpt-5.6-terra |
 | o4-mini-2025-04-16, o4-mini |  | deprecated | TBD | 🔴 2026-10-23 | gpt-5.6-terra |
-| /v1/prompts and reusable prompt objects |  | deprecated | TBD | 🔴 2026-11-30 | Move prompt content into your application code. Migration guide |
-| Evals dashboard, API, and graders for eval workflows |  | deprecated | TBD | 🔴 2026-11-30 | Migrate to Promptfoo. For fine-tuning graders, see the fine-tuning timeline. |
-| Agent Builder |  | deprecated | TBD | 🔴 2026-11-30 | Agents SDK or ChatGPT Workspace Agents. Migration guide. ChatKit remains available. |
-| gpt-image-1-mini |  | deprecated | TBD | 🟡 2026-12-01 | gpt-image-2.6-sunburst or gpt-image-2.6-flare |
-| gpt-image-1.5, gpt-image-1.5-2025-12-16 |  | deprecated | TBD | 🟡 2026-12-01 | gpt-image-2.6-sunburst or gpt-image-2.6-flare |
-| chatgpt-image-latest |  | deprecated | TBD | 🟡 2026-12-01 | gpt-image-2.6-sunburst or gpt-image-2.6-flare |
-| gpt-5, gpt-5-2025-08-07 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.1-sol |
+| /v1/prompts and reusable prompt objects |  | deprecated | TBD | 🔴 2026-11-30 | Move prompts into code |
+| Evals API and dashboard, Datasets, prompt optimizer, and graders for eval workflows |  | deprecated | TBD | 🔴 2026-11-30 | Promptfoo. Fine-tuning |
+| Agent Builder |  | deprecated | TBD | 🔴 2026-11-30 | Agents SDK or ChatGPT Workspace Agents |
+| gpt-image-1-mini |  | deprecated | TBD | 🔴 2026-12-01 | gpt-image-2.6-sunburst or gpt-image-2.6-flare |
+| gpt-image-1.5, gpt-image-1.5-2025-12-16 |  | deprecated | TBD | 🔴 2026-12-01 | gpt-image-2.6-sunburst or gpt-image-2.6-flare |
+| chatgpt-image-latest |  | deprecated | TBD | 🔴 2026-12-01 | gpt-image-2.6-sunburst or gpt-image-2.6-flare |
+| gpt-5, gpt-5-2025-08-07 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.2-sol |
 | gpt-5-mini, gpt-5-mini-2025-08-07 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.1-terra |
 | gpt-5-nano, gpt-5-nano-2025-08-07 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6-luna |
-| gpt-5-pro, gpt-5-pro-2025-10-06 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.1-sol (reasoning.mode: pro) in the Responses API |
-| o3, o3-2025-04-16 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.1-sol |
-| o3-pro, o3-pro-2025-06-10 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.1-sol (reasoning.mode: pro) in the Responses API |
+| gpt-5-pro, gpt-5-pro-2025-10-06 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.2-sol (reasoning.mode: pro) in the Responses API |
+| o3, o3-2025-04-16 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.2-sol |
+| o3-pro, o3-pro-2025-06-10 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.2-sol (reasoning.mode: pro) in the Responses API |
 | Self-serve fine-tuning job creation |  | deprecated | TBD | 🟡 2026-12-15 | See the fine-tuning timeline. |
 | tts-1 |  | deprecated | TBD | 2027-01-06 | gpt-realtime-2.1-mini |
 | tts-1-hd |  | deprecated | TBD | 2027-01-06 | gpt-realtime-2.1-mini |
@@ -216,9 +216,9 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | gpt-4o-mini-transcribe, gpt-4o-mini-transcribe-2025-12-15 |  | deprecated | TBD | 2027-02-26 | gpt-live-transcribe or gpt-transcribe |
 | gpt-4o-transcribe-diarize |  | deprecated | TBD | 2027-02-26 | gpt-live-transcribe or gpt-transcribe |
 | /v1/audio/translations |  | deprecated | TBD | 2027-02-26 | /v1/realtime/translations |
-| gpt-5.3-codex |  | deprecated | TBD | 2027-04-01 | gpt-6-sol |
+| gpt-5.3-codex |  | deprecated | TBD | 2027-04-01 | gpt-6.2-sol |
 | gpt-5.4-nano, gpt-5.4-nano-2026-03-17 |  | deprecated | TBD | 2027-04-01 | gpt-6-luna |
-| gpt-5.1, gpt-5.1-2025-11-13 |  | deprecated | TBD | 2027-04-01 | gpt-6-sol |
+| gpt-5.1, gpt-5.1-2025-11-13 |  | deprecated | TBD | 2027-04-01 | gpt-6.2-sol |
 
 ### Vertex AI
 

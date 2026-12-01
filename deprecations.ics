@@ -3,62 +3,10 @@ VERSION:2.0
 PRODID:-//ModelDeprecationTracker//EN
 X-WR-CALNAME:Model Deprecations
 BEGIN:VEVENT
-SUMMARY:[OpenAI] Model deprecation: gpt-image-1-mini
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-DESCRIPTION:Model: gpt-image-1-mini\nReplacement: gpt-image-2.6-sunburst o
- r gpt-image-2.6-flare\nStatus: deprecated
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:gpt-image-1-mini shutdown in 7 days
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:gpt-image-1-mini shutdown in 30 days
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[OpenAI] Model deprecation: gpt-image-1.5\, gpt-image-1.5-2025-12-
- 16
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-DESCRIPTION:Model: gpt-image-1.5\, gpt-image-1.5-2025-12-16\nReplacement: 
- gpt-image-2.6-sunburst or gpt-image-2.6-flare\nStatus: deprecated
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:gpt-image-1.5\, gpt-image-1.5-2025-12-16 shutdown in 7 days
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:gpt-image-1.5\, gpt-image-1.5-2025-12-16 shutdown in 30 days
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[OpenAI] Model deprecation: chatgpt-image-latest
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-DESCRIPTION:Model: chatgpt-image-latest\nReplacement: gpt-image-2.6-sunbur
- st or gpt-image-2.6-flare\nStatus: deprecated
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:chatgpt-image-latest shutdown in 7 days
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:chatgpt-image-latest shutdown in 30 days
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[OpenAI] Model deprecation: gpt-5\, gpt-5-2025-08-07
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DESCRIPTION:Model: gpt-5\, gpt-5-2025-08-07\nReplacement: gpt-6.1-sol\nSta
+DESCRIPTION:Model: gpt-5\, gpt-5-2025-08-07\nReplacement: gpt-6.2-sol\nSta
  tus: deprecated
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -109,7 +57,7 @@ BEGIN:VEVENT
 SUMMARY:[OpenAI] Model deprecation: gpt-5-pro\, gpt-5-pro-2025-10-06
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DESCRIPTION:Model: gpt-5-pro\, gpt-5-pro-2025-10-06\nReplacement: gpt-6.1-
+DESCRIPTION:Model: gpt-5-pro\, gpt-5-pro-2025-10-06\nReplacement: gpt-6.2-
  sol (reasoning.mode: pro) in the Responses API\nStatus: deprecated
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -126,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:[OpenAI] Model deprecation: o3\, o3-2025-04-16
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DESCRIPTION:Model: o3\, o3-2025-04-16\nReplacement: gpt-6.1-sol\nStatus: d
+DESCRIPTION:Model: o3\, o3-2025-04-16\nReplacement: gpt-6.2-sol\nStatus: d
  eprecated
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -143,7 +91,7 @@ BEGIN:VEVENT
 SUMMARY:[OpenAI] Model deprecation: o3-pro\, o3-pro-2025-06-10
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DESCRIPTION:Model: o3-pro\, o3-pro-2025-06-10\nReplacement: gpt-6.1-sol (r
+DESCRIPTION:Model: o3-pro\, o3-pro-2025-06-10\nReplacement: gpt-6.2-sol (r
  easoning.mode: pro) in the Responses API\nStatus: deprecated
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -548,8 +496,8 @@ BEGIN:VEVENT
 SUMMARY:[OpenAI] Model deprecation: gpt-5.3-codex
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
-DESCRIPTION:Model: gpt-5.3-codex\nReplacement: gpt-6-sol\nStatus: deprecat
- ed
+DESCRIPTION:Model: gpt-5.3-codex\nReplacement: gpt-6.2-sol\nStatus: deprec
+ ated
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-5.3-codex shutdown in 7 days
@@ -582,8 +530,8 @@ BEGIN:VEVENT
 SUMMARY:[OpenAI] Model deprecation: gpt-5.1\, gpt-5.1-2025-11-13
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
-DESCRIPTION:Model: gpt-5.1\, gpt-5.1-2025-11-13\nReplacement: gpt-6-sol\nS
- tatus: deprecated
+DESCRIPTION:Model: gpt-5.1\, gpt-5.1-2025-11-13\nReplacement: gpt-6.2-sol
+ \nStatus: deprecated
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-5.1\, gpt-5.1-2025-11-13 shutdown in 7 days
@@ -592,64 +540,6 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:gpt-5.1\, gpt-5.1-2025-11-13 shutdown in 30 days
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[OpenAI] Model deprecation: /v1/prompts and reusable prompt object
- s
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-DESCRIPTION:Model: /v1/prompts and reusable prompt objects\nReplacement: M
- ove prompt content into your application code. Migration guide\nStatus: de
- precated
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:/v1/prompts and reusable prompt objects shutdown in 7 days
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:/v1/prompts and reusable prompt objects shutdown in 30 days
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[OpenAI] Model deprecation: Evals dashboard\, API\, and graders fo
- r eval workflows
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-DESCRIPTION:Model: Evals dashboard\, API\, and graders for eval workflows
- \nReplacement: Migrate to Promptfoo. For fine-tuning graders\, see the fin
- e-tuning timeline.\nStatus: deprecated
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Evals dashboard\, API\, and graders for eval workflows shutdow
- n in 7 days
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Evals dashboard\, API\, and graders for eval workflows shutdow
- n in 30 days
-TRIGGER:-P30D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[OpenAI] Model deprecation: Agent Builder
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-DESCRIPTION:Model: Agent Builder\nReplacement: Agents SDK or ChatGPT Works
- pace Agents. Migration guide. ChatKit remains available.\nStatus: deprecat
- ed
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Agent Builder shutdown in 7 days
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Agent Builder shutdown in 30 days
 TRIGGER:-P30D
 END:VALARM
 END:VEVENT
@@ -706,6 +596,114 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:/v1/audio/translations shutdown in 30 days
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[OpenAI] Model deprecation: gpt-image-1-mini
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+DESCRIPTION:Model: gpt-image-1-mini\nReplacement: gpt-image-2.6-sunburst o
+ r gpt-image-2.6-flare\nStatus: deprecated
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:gpt-image-1-mini shutdown in 7 days
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:gpt-image-1-mini shutdown in 30 days
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[OpenAI] Model deprecation: gpt-image-1.5\, gpt-image-1.5-2025-12-
+ 16
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+DESCRIPTION:Model: gpt-image-1.5\, gpt-image-1.5-2025-12-16\nReplacement: 
+ gpt-image-2.6-sunburst or gpt-image-2.6-flare\nStatus: deprecated
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:gpt-image-1.5\, gpt-image-1.5-2025-12-16 shutdown in 7 days
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:gpt-image-1.5\, gpt-image-1.5-2025-12-16 shutdown in 30 days
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[OpenAI] Model deprecation: chatgpt-image-latest
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+DESCRIPTION:Model: chatgpt-image-latest\nReplacement: gpt-image-2.6-sunbur
+ st or gpt-image-2.6-flare\nStatus: deprecated
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:chatgpt-image-latest shutdown in 7 days
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:chatgpt-image-latest shutdown in 30 days
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[OpenAI] Model deprecation: /v1/prompts and reusable prompt object
+ s
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+DESCRIPTION:Model: /v1/prompts and reusable prompt objects\nReplacement: M
+ ove prompts into code\nStatus: deprecated
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:/v1/prompts and reusable prompt objects shutdown in 7 days
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:/v1/prompts and reusable prompt objects shutdown in 30 days
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[OpenAI] Model deprecation: Evals API and dashboard\, Datasets\, p
+ rompt optimizer\, and graders for eval workflows
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+DESCRIPTION:Model: Evals API and dashboard\, Datasets\, prompt optimizer\,
+  and graders for eval workflows\nReplacement: Promptfoo. Fine-tuning\nStat
+ us: deprecated
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Evals API and dashboard\, Datasets\, prompt optimizer\, and gr
+ aders for eval workflows shutdown in 7 days
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Evals API and dashboard\, Datasets\, prompt optimizer\, and gr
+ aders for eval workflows shutdown in 30 days
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[OpenAI] Model deprecation: Agent Builder
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+DESCRIPTION:Model: Agent Builder\nReplacement: Agents SDK or ChatGPT Works
+ pace Agents\nStatus: deprecated
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Agent Builder shutdown in 7 days
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Agent Builder shutdown in 30 days
 TRIGGER:-P30D
 END:VALARM
 END:VEVENT
@@ -1411,8 +1409,8 @@ BEGIN:VEVENT
 SUMMARY:[OpenAI] Model deprecation: dall-e-2
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
-DESCRIPTION:Model: dall-e-2\nReplacement: gpt-image-2\, gpt-image-1\, or g
- pt-image-1-mini\nStatus: deprecated
+DESCRIPTION:Model: dall-e-2\nReplacement: Image generation guide\nStatus: 
+ deprecated
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:dall-e-2 shutdown in 7 days
@@ -1428,8 +1426,8 @@ BEGIN:VEVENT
 SUMMARY:[OpenAI] Model deprecation: dall-e-3
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
-DESCRIPTION:Model: dall-e-3\nReplacement: gpt-image-2\, gpt-image-1\, or g
- pt-image-1-mini\nStatus: deprecated
+DESCRIPTION:Model: dall-e-3\nReplacement: Image generation guide\nStatus: 
+ deprecated
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:dall-e-3 shutdown in 7 days
@@ -3102,7 +3100,7 @@ SUMMARY:[Anthropic] Model deprecation: claude-sonnet-4-5-20250929
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 DESCRIPTION:Model: claude-sonnet-4-5-20250929\nReplacement: claude-sonnet-
- 5-5\nStatus: deprecated
+ 5-5\nStatus: retired
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:claude-sonnet-4-5-20250929 shutdown in 7 days

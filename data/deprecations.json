@@ -1,38 +1,11 @@
 [
   {
     "provider": "OpenAI",
-    "model_name": "gpt-image-1-mini",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-12-01",
-    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
-    "model_name": "gpt-image-1.5, gpt-image-1.5-2025-12-16",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-12-01",
-    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
-    "model_name": "chatgpt-image-latest",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-12-01",
-    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
     "model_name": "gpt-5, gpt-5-2025-08-07",
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-12-11",
-    "replacement": "gpt-6.1-sol",
+    "replacement": "gpt-6.2-sol",
     "status": "deprecated"
   },
   {
@@ -59,7 +32,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-12-11",
-    "replacement": "gpt-6.1-sol (reasoning.mode: pro) in the Responses API",
+    "replacement": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
     "status": "deprecated"
   },
   {
@@ -68,7 +41,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-12-11",
-    "replacement": "gpt-6.1-sol",
+    "replacement": "gpt-6.2-sol",
     "status": "deprecated"
   },
   {
@@ -77,7 +50,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-12-11",
-    "replacement": "gpt-6.1-sol (reasoning.mode: pro) in the Responses API",
+    "replacement": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
     "status": "deprecated"
   },
   {
@@ -284,7 +257,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-04-01",
-    "replacement": "gpt-6-sol",
+    "replacement": "gpt-6.2-sol",
     "status": "deprecated"
   },
   {
@@ -302,34 +275,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2027-04-01",
-    "replacement": "gpt-6-sol",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
-    "model_name": "/v1/prompts and reusable prompt objects",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-11-30",
-    "replacement": "Move prompt content into your application code. Migration guide",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
-    "model_name": "Evals dashboard, API, and graders for eval workflows",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-11-30",
-    "replacement": "Migrate to Promptfoo. For fine-tuning graders, see the fine-tuning timeline.",
-    "status": "deprecated"
-  },
-  {
-    "provider": "OpenAI",
-    "model_name": "Agent Builder",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2026-11-30",
-    "replacement": "Agents SDK or ChatGPT Workspace Agents. Migration guide. ChatKit remains available.",
+    "replacement": "gpt-6.2-sol",
     "status": "deprecated"
   },
   {
@@ -357,6 +303,60 @@
     "deprecated_date": "",
     "shutdown_date": "2027-02-26",
     "replacement": "/v1/realtime/translations",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "gpt-image-1-mini",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-12-01",
+    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "gpt-image-1.5, gpt-image-1.5-2025-12-16",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-12-01",
+    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "chatgpt-image-latest",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-12-01",
+    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "/v1/prompts and reusable prompt objects",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-11-30",
+    "replacement": "Move prompts into code",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "Evals API and dashboard, Datasets, prompt optimizer, and graders for eval workflows",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-11-30",
+    "replacement": "Promptfoo. Fine-tuning",
+    "status": "deprecated"
+  },
+  {
+    "provider": "OpenAI",
+    "model_name": "Agent Builder",
+    "model_id": "",
+    "deprecated_date": "",
+    "shutdown_date": "2026-11-30",
+    "replacement": "Agents SDK or ChatGPT Workspace Agents",
     "status": "deprecated"
   },
   {
@@ -725,7 +725,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-05-12",
-    "replacement": "gpt-image-2, gpt-image-1, or gpt-image-1-mini",
+    "replacement": "Image generation guide",
     "status": "deprecated"
   },
   {
@@ -734,7 +734,7 @@
     "model_id": "",
     "deprecated_date": "",
     "shutdown_date": "2026-05-12",
-    "replacement": "gpt-image-2, gpt-image-1, or gpt-image-1-mini",
+    "replacement": "Image generation guide",
     "status": "deprecated"
   },
   {
@@ -1572,7 +1572,7 @@
     "deprecated_date": "2026-09-30",
     "shutdown_date": "2026-11-30",
     "replacement": "claude-sonnet-5-5",
-    "status": "deprecated"
+    "status": "retired"
   },
   {
     "provider": "Anthropic",
