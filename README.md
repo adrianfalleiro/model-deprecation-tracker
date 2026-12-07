@@ -19,7 +19,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-12-06*
+*Last updated: 2026-12-07*
 
 ### Anthropic
 
@@ -192,9 +192,9 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | o3, o3-2025-04-16 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.2-sol |
 | o3-pro, o3-pro-2025-06-10 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.2-sol (reasoning.mode: pro) in the Responses API |
 | Self-serve fine-tuning job creation |  | deprecated | TBD | 🟡 2026-12-15 | See the fine-tuning timeline. |
-| tts-1 |  | deprecated | TBD | 2027-01-06 | gpt-realtime-2.1-mini |
-| tts-1-hd |  | deprecated | TBD | 2027-01-06 | gpt-realtime-2.1-mini |
-| gpt-4o-mini-tts, gpt-4o-mini-tts-2025-03-20, gpt-4o-mini-tts-2025-12-15 |  | deprecated | TBD | 2027-01-06 | gpt-realtime-2.1-mini |
+| tts-1 |  | deprecated | TBD | 🟡 2027-01-06 | gpt-realtime-2.1-mini |
+| tts-1-hd |  | deprecated | TBD | 🟡 2027-01-06 | gpt-realtime-2.1-mini |
+| gpt-4o-mini-tts, gpt-4o-mini-tts-2025-03-20, gpt-4o-mini-tts-2025-12-15 |  | deprecated | TBD | 🟡 2027-01-06 | gpt-realtime-2.1-mini |
 | GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and service_tier: fast or priority |  | deprecated | TBD | 2027-01-11 | The same models with EU data residency and Standard processing (service_tier: default), or the GPT-6.2 model family. |
 | GPT-4o (gpt-4o-2024-08-06, gpt-4o-2024-11-20) |  | deprecated | TBD | 2027-01-14 | gpt-6-luna |
 | GPT-4o mini (gpt-4o-mini-2024-07-18) |  | deprecated | TBD | 2027-01-14 | gpt-6-luna |
