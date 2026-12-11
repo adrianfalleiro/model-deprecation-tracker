@@ -19,7 +19,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-12-10*
+*Last updated: 2026-12-11*
 
 ### Anthropic
 
@@ -185,13 +185,13 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | gpt-image-1-mini |  | deprecated | TBD | 🔴 2026-12-01 | gpt-image-2.6-sunburst or gpt-image-2.6-flare |
 | gpt-image-1.5, gpt-image-1.5-2025-12-16 |  | deprecated | TBD | 🔴 2026-12-01 | gpt-image-2.6-sunburst or gpt-image-2.6-flare |
 | chatgpt-image-latest |  | deprecated | TBD | 🔴 2026-12-01 | gpt-image-2.6-sunburst or gpt-image-2.6-flare |
-| gpt-5, gpt-5-2025-08-07 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.2-sol |
-| gpt-5-mini, gpt-5-mini-2025-08-07 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.1-terra |
-| gpt-5-nano, gpt-5-nano-2025-08-07 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6-luna |
-| gpt-5-pro, gpt-5-pro-2025-10-06 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.2-sol (reasoning.mode: pro) in the Responses API |
-| o3, o3-2025-04-16 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.2-sol |
-| o3-pro, o3-pro-2025-06-10 |  | deprecated | TBD | 🟡 2026-12-11 | gpt-6.2-sol (reasoning.mode: pro) in the Responses API |
-| Self-serve fine-tuning job creation |  | deprecated | TBD | 🟡 2026-12-15 | See the fine-tuning timeline. |
+| gpt-5, gpt-5-2025-08-07 |  | deprecated | TBD | 🔴 2026-12-11 | gpt-6.2-sol |
+| gpt-5-mini, gpt-5-mini-2025-08-07 |  | deprecated | TBD | 🔴 2026-12-11 | gpt-6.1-terra |
+| gpt-5-nano, gpt-5-nano-2025-08-07 |  | deprecated | TBD | 🔴 2026-12-11 | gpt-6-luna |
+| gpt-5-pro, gpt-5-pro-2025-10-06 |  | deprecated | TBD | 🔴 2026-12-11 | gpt-6.2-sol (reasoning.mode: pro) in the Responses API |
+| o3, o3-2025-04-16 |  | deprecated | TBD | 🔴 2026-12-11 | gpt-6.2-sol |
+| o3-pro, o3-pro-2025-06-10 |  | deprecated | TBD | 🔴 2026-12-11 | gpt-6.2-sol (reasoning.mode: pro) in the Responses API |
+| Self-serve fine-tuning API and dashboard |  | deprecated | TBD | 🟡 2026-12-15 | See the fine-tuning timeline. |
 | tts-1 |  | deprecated | TBD | 🟡 2027-01-06 | gpt-realtime-2.1-mini |
 | tts-1-hd |  | deprecated | TBD | 🟡 2027-01-06 | gpt-realtime-2.1-mini |
 | gpt-4o-mini-tts, gpt-4o-mini-tts-2025-03-20, gpt-4o-mini-tts-2025-12-15 |  | deprecated | TBD | 🟡 2027-01-06 | gpt-realtime-2.1-mini |
