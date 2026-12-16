@@ -2224,15 +2224,6 @@
   },
   {
     "provider": "Azure Foundry (OpenAI)",
-    "model_name": "gpt-live-1 (2026-09-10)",
-    "model_id": "",
-    "deprecated_date": "",
-    "shutdown_date": "2027-09-10",
-    "replacement": "gpt-live-1.1",
-    "status": "active"
-  },
-  {
-    "provider": "Azure Foundry (OpenAI)",
     "model_name": "gpt-live-transcribe (2026-07-28)",
     "model_id": "",
     "deprecated_date": "",

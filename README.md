@@ -19,7 +19,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-12-15*
+*Last updated: 2026-12-16*
 
 ### Anthropic
 
@@ -49,7 +49,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | Model | Model ID | Status | Deprecated | Shutdown | Replacement |
 |-------|----------|--------|------------|----------|-------------|
 | claude-sonnet-4-5 (1) |  | retired | TBD | 🔴 2026-11-30 | claude-sonnet-5-5 |
-| claude-opus-5-5-fast (2) |  | active | TBD | 2027-01-15 |  |
+| claude-opus-5-5-fast (2) |  | active | TBD | 🟡 2027-01-15 |  |
 | claude-opus-4-6 (1) |  | active | TBD | 2027-02-02 |  |
 | claude-sonnet-4-6 (1) |  | active | TBD | 2027-02-10 |  |
 | claude-opus-4-5 (1) |  | active | TBD | 2027-02-22 | claude-opus-5-5 |
@@ -130,7 +130,6 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | gpt-5.4-pro (2026-03-05) |  | active | TBD | 2027-09-07 |  |
 | gpt-image-2.5-flare (2026-09-09) |  | active | TBD | 2027-09-09 |  |
 | gpt-image-2.5-sunburst (2026-09-09) |  | active | TBD | 2027-09-09 |  |
-| gpt-live-1 (2026-09-10) |  | active | TBD | 2027-09-10 | gpt-live-1.1 |
 | gpt-5.4-mini (2026-03-17) |  | active | TBD | 2027-09-21 |  |
 | gpt-5.4-nano (2026-03-17) |  | active | TBD | 2027-09-21 |  |
 | gpt-image-2 (2026-04-21) |  | active | TBD | 2027-10-21 |  |
