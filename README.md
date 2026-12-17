@@ -19,7 +19,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-12-16*
+*Last updated: 2026-12-17*
 
 ### Anthropic
 
@@ -121,11 +121,8 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | gpt-5-mini (2025-08-07) |  | active | TBD | 2027-07-13 |  |
 | gpt-5.1 (2025-11-13) |  | active | TBD | 2027-07-13 |  |
 | gpt-5.2-codex (2026-01-14) |  | active | TBD | 2027-07-13 |  |
-| gpt-realtime-2.1 (2026-07-07) |  | active | TBD | 2027-07-31 |  |
-| gpt-realtime-2.1-mini (2026-07-07) |  | active | TBD | 2027-07-31 |  |
 | gpt-5.3-codex (2026-02-24) |  | active | TBD | 2027-08-24 |  |
 | gpt-audio-1.5 (2026-02-23) |  | active | TBD | 2027-08-24 |  |
-| gpt-realtime-1.5 (2026-02-23) |  | active | TBD | 2027-08-24 | gpt-realtime-2.1 |
 | gpt-5.4 (2026-03-05) |  | active | TBD | 2027-09-02 |  |
 | gpt-5.4-pro (2026-03-05) |  | active | TBD | 2027-09-07 |  |
 | gpt-image-2.5-flare (2026-09-09) |  | active | TBD | 2027-09-09 |  |
@@ -190,7 +187,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | gpt-5-pro, gpt-5-pro-2025-10-06 |  | deprecated | TBD | 🔴 2026-12-11 | gpt-6.2-sol (reasoning.mode: pro) in the Responses API |
 | o3, o3-2025-04-16 |  | deprecated | TBD | 🔴 2026-12-11 | gpt-6.2-sol |
 | o3-pro, o3-pro-2025-06-10 |  | deprecated | TBD | 🔴 2026-12-11 | gpt-6.2-sol (reasoning.mode: pro) in the Responses API |
-| Self-serve fine-tuning API and dashboard |  | deprecated | TBD | 🔴 2026-12-15 | See the fine-tuning timeline. |
+| Self-serve fine-tuning API and dashboard |  | deprecated | TBD | 🔴 2026-12-15 | Use existing models and manage checkpoint access |
 | tts-1 |  | deprecated | TBD | 🟡 2027-01-06 | gpt-realtime-2.1-mini |
 | tts-1-hd |  | deprecated | TBD | 🟡 2027-01-06 | gpt-realtime-2.1-mini |
 | gpt-4o-mini-tts, gpt-4o-mini-tts-2025-03-20, gpt-4o-mini-tts-2025-12-15 |  | deprecated | TBD | 🟡 2027-01-06 | gpt-realtime-2.1-mini |
