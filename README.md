@@ -19,7 +19,7 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 
 <!-- DEPRECATION_TABLE_START -->
 
-*Last updated: 2026-12-20*
+*Last updated: 2026-12-21*
 
 ### Anthropic
 
@@ -85,11 +85,11 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | gpt-chat-latest (2026-05-28) |  | retired | TBD | 🔴 2026-12-08 |  |
 | gpt-chat-latest (2026-08-06) |  | active | TBD | 🟡 2027-01-12 |  |
 | gpt-4o (2024-05-13) |  | deprecated | TBD | 🟡 2027-01-14 | gpt-5.1 (2025-11-13) |
-| gpt-4o-mini-transcribe (2025-03-20) |  | active | TBD | 2027-01-20 | gpt-live-transcribe, gpt-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 |
-| gpt-4o-mini-tts (2025-03-20) |  | active | TBD | 2027-01-20 | Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash |
-| gpt-realtime-2 (2026-05-06) |  | active | TBD | 2027-01-20 | gpt-realtime-2.1 |
-| tts (001) |  | active | TBD | 2027-01-20 | Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash |
-| tts-hd (001) |  | active | TBD | 2027-01-20 | Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash |
+| gpt-4o-mini-transcribe (2025-03-20) |  | active | TBD | 🟡 2027-01-20 | gpt-live-transcribe, gpt-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 |
+| gpt-4o-mini-tts (2025-03-20) |  | active | TBD | 🟡 2027-01-20 | Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash |
+| gpt-realtime-2 (2026-05-06) |  | active | TBD | 🟡 2027-01-20 | gpt-realtime-2.1 |
+| tts (001) |  | active | TBD | 🟡 2027-01-20 | Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash |
+| tts-hd (001) |  | active | TBD | 🟡 2027-01-20 | Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash |
 | gpt-chat-latest (2026-10-07) |  | active | TBD | 2027-02-02 |  |
 | gpt-5 (2025-08-07) |  | active | TBD | 2027-02-09 |  |
 | gpt-5-nano (2025-08-07) |  | active | TBD | 2027-02-09 |  |
@@ -198,15 +198,15 @@ Download [deprecations.ics](deprecations.ics) and import it into your calendar a
 | gpt-4o-mini, gpt-4o-mini-2024-07-18 |  | deprecated | TBD | 🟡 2027-01-14 | gpt-6-luna |
 | gpt-4.1, gpt-4.1-2025-04-14 |  | deprecated | TBD | 🟡 2027-01-14 | gpt-6-luna |
 | gpt-4.1-mini, gpt-4.1-mini-2025-04-14 |  | deprecated | TBD | 🟡 2027-01-14 | gpt-6-luna |
-| gpt-realtime, gpt-realtime-2025-08-28 |  | deprecated | TBD | 2027-01-20 | gpt-realtime-2.1 |
-| gpt-audio, gpt-audio-2025-08-28 |  | deprecated | TBD | 2027-01-20 | gpt-audio-1.5 |
-| gpt-4o-audio |  | deprecated | TBD | 2027-01-20 | gpt-audio-1.5 |
-| gpt-4o-realtime |  | deprecated | TBD | 2027-01-20 | gpt-realtime-2.1 |
-| gpt-realtime-mini, gpt-realtime-mini-2025-12-15 |  | deprecated | TBD | 2027-01-20 | gpt-realtime-2.1-mini |
-| gpt-audio-mini, gpt-audio-mini-2025-12-15 |  | deprecated | TBD | 2027-01-20 | gpt-audio-1.5 |
-| gpt-4o-mini-realtime |  | deprecated | TBD | 2027-01-20 | gpt-realtime-2.1-mini |
-| gpt-4o-mini-audio |  | deprecated | TBD | 2027-01-20 | gpt-audio-1.5 |
-| gpt-4o-mini-transcribe-2025-03-20 |  | deprecated | TBD | 2027-01-20 | gpt-4o-mini-transcribe-2025-12-15 |
+| gpt-realtime, gpt-realtime-2025-08-28 |  | deprecated | TBD | 🟡 2027-01-20 | gpt-realtime-2.1 |
+| gpt-audio, gpt-audio-2025-08-28 |  | deprecated | TBD | 🟡 2027-01-20 | gpt-audio-1.5 |
+| gpt-4o-audio |  | deprecated | TBD | 🟡 2027-01-20 | gpt-audio-1.5 |
+| gpt-4o-realtime |  | deprecated | TBD | 🟡 2027-01-20 | gpt-realtime-2.1 |
+| gpt-realtime-mini, gpt-realtime-mini-2025-12-15 |  | deprecated | TBD | 🟡 2027-01-20 | gpt-realtime-2.1-mini |
+| gpt-audio-mini, gpt-audio-mini-2025-12-15 |  | deprecated | TBD | 🟡 2027-01-20 | gpt-audio-1.5 |
+| gpt-4o-mini-realtime |  | deprecated | TBD | 🟡 2027-01-20 | gpt-realtime-2.1-mini |
+| gpt-4o-mini-audio |  | deprecated | TBD | 🟡 2027-01-20 | gpt-audio-1.5 |
+| gpt-4o-mini-transcribe-2025-03-20 |  | deprecated | TBD | 🟡 2027-01-20 | gpt-4o-mini-transcribe-2025-12-15 |
 | gpt-5.5-cyber-preview |  | deprecated | TBD | 2027-02-01 | The most capable cyber model available to you. |
 | gpt-image-2, gpt-image-2-2026-04-21 |  | deprecated | TBD | 2027-02-10 | gpt-image-2.6-sunburst or gpt-image-2.6-flare |
 | whisper-1 |  | deprecated | TBD | 2027-02-26 | gpt-live-transcribe or gpt-transcribe |
